@@ -1,0 +1,8 @@
+// jsconfig.json
+{
+  "compilerOptions": {
+    "baseUrl": "src", // This tells VS Code that 'src' is the base for imports
+    "jsx": "react-jsx"
+  },
+  "include": ["src"] // This tells VS Code to only look inside the 'src' folder
+}
